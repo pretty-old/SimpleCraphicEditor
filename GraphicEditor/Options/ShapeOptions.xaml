@@ -1,0 +1,59 @@
+﻿<UserControl x:Class="GraphicEditor.Options.ShapeOptions"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:resources="clr-namespace:GraphicEditor.Resources"
+             xmlns:local="clr-namespace:GraphicEditor.Options"
+             Height="80" MinWidth="200"
+             Background="#2A2A2C">
+
+    <Border Background="#2A2A2C" Padding="6" CornerRadius="4">
+        <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+            
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="4">
+                <TextBlock Text="Shape:" Foreground="White" VerticalAlignment="Center" Margin="0,0,8,0"/>
+                <ComboBox x:Name="ShapeComboBox" Width="100"/>
+            </StackPanel>
+            
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="4">
+                <TextBlock Text="Border Color:" Foreground="White" Margin="0,0,8,2"/>
+                <Border x:Name="CurrentStrokeColor" Width="40" Height="20" Background="White"
+                        MouseDown="CurrentStrokeColor_MouseDown"/>
+                <Popup x:Name="StrokeColorPopup" PlacementTarget="{Binding ElementName=CurrentStrokeColor}" 
+                       Placement="Bottom" StaysOpen="True" PopupAnimation="Fade">
+                    <Border x:Name="BorderColorPopup"
+                            Background="#FF2A2A2C"
+                            BorderBrush="#FF3A3A3F"
+                            BorderThickness="1"
+                            CornerRadius="6"
+                            Padding="0"
+                            Width="200"
+                            Height="160">
+                        <resources:ColorPicker x:Name="BorderColorPicker" Width="190" Height="150"/>
+                    </Border>
+                </Popup>
+            </StackPanel>
+            
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="4">
+                <TextBlock Text="Fill Color:" Foreground="White" Margin="0,0,8,2"/>
+                <Border x:Name="CurrentFillColor" Width="40" Height="20" Background="White"
+                        MouseDown="CurrentFillColor_MouseDown"/>
+                <Popup x:Name="BrushColorPopup" PlacementTarget="{Binding ElementName=CurrentFillColor}" 
+                       Placement="Bottom" StaysOpen="True" PopupAnimation="Fade">
+                    <Border x:Name="PopupBorder"
+                            Background="#FF2A2A2C"
+                            BorderBrush="#FF3A3A3F"
+                            BorderThickness="1"
+                            CornerRadius="6"
+                            Padding="0"
+                            Width="200"
+                            Height="160">
+                        <resources:ColorPicker x:Name="FillColorPicker" Width="190" Height="150"/>
+                    </Border>
+                </Popup>
+            </StackPanel>
+
+        </StackPanel>
+    </Border>
+</UserControl>

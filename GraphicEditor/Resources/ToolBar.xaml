@@ -1,0 +1,29 @@
+﻿<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Цвета -->
+    <SolidColorBrush x:Key="ToolBarBackgroundBrush" Color="#2E2E30"/>
+    <SolidColorBrush x:Key="ToolBarBorderBrush" Color="#141414"/>
+
+    <!-- TOOLBAR -->
+    <Style TargetType="ToolBar">
+        <Setter Property="Background" Value="Transparent"/>
+        <Setter Property="OverridesDefaultStyle" Value="True"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="ToolBar">
+                    <ContentPresenter/>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    
+    <Style TargetType="Button">
+        <Setter Property="Background" Value="#3A3A3D"/>
+        <Setter Property="Foreground" Value="White"/>
+        <Setter Property="BorderBrush" Value="#4A4A4D"/>
+        <Setter Property="Padding" Value="6,3"/>
+    </Style>
+
+</ResourceDictionary>

@@ -1,0 +1,61 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>net9.0-windows</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <UseWPF>true</UseWPF>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Page Update="Resources\ToolBar.xaml">
+        <Generator>MSBuild:Compile</Generator>
+        <XamlRuntime>Wpf</XamlRuntime>
+        <SubType>Designer</SubType>
+      </Page>
+      <Page Update="Resources\ProgressBar.xaml">
+        <Generator>MSBuild:Compile</Generator>
+        <XamlRuntime>Wpf</XamlRuntime>
+        <SubType>Designer</SubType>
+      </Page>
+      <Page Update="Options\FillOptions.xaml">
+        <Generator>MSBuild:Compile</Generator>
+        <XamlRuntime>Wpf</XamlRuntime>
+        <SubType>Designer</SubType>
+      </Page>
+      <Page Update="Options\BrushOptions.xaml">
+        <Generator>MSBuild:Compile</Generator>
+        <XamlRuntime>Wpf</XamlRuntime>
+        <SubType>Designer</SubType>
+      </Page>
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="SharpVectors.Wpf" Version="1.8.5" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Remove="Assets\BrushIcon.png" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Folder Include="Assets\" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Remove="Assets\BrushIcon1.png" />
+      <Resource Include="Assets\BrushIcon1.png" />
+      <None Remove="Assets\BrushIcon3.png" />
+      <Resource Include="Assets\BrushIcon3.png" />
+      <None Remove="Assets\FillIcon.png" />
+      <Resource Include="Assets\FillIcon.png" />
+      <None Remove="Assets\SelectIcon.png" />
+      <Resource Include="Assets\SelectIcon.png" />
+      <None Remove="Assets\EraseIcon.png" />
+      <Resource Include="Assets\EraseIcon.png" />
+      <None Remove="Assets\ShapeIcon.png" />
+      <Resource Include="Assets\ShapeIcon.png" />
+    </ItemGroup>
+
+</Project>

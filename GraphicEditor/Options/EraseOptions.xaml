@@ -1,0 +1,16 @@
+﻿<UserControl x:Class="GraphicEditor.Options.EraseOptions"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:local="clr-namespace:GraphicEditor.Options"
+             mc:Ignorable="d"
+             d:DesignHeight="50" d:DesignWidth="300"
+             Background="#2A2A2C">
+    
+    <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="4">
+        <TextBlock Text="Size:" Foreground="White" VerticalAlignment="Center" Margin="0,0,8,0"/>
+        <Slider Width="60" Minimum="1" Maximum="50" Value="5"
+                ValueChanged="SliderValueChanged"/>
+    </StackPanel>
+</UserControl>

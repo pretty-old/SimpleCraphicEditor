@@ -1,0 +1,27 @@
+﻿    private void PreviewMouseWheel(object sender, MouseWheelEventArgs e)
+    {
+        if (!Keyboard.IsKeyDown(Key.LeftCtrl) && !Keyboard.IsKeyDown(Key.RightCtrl))
+            return;
+
+        double zoom = CanvasScale.ScaleX;
+        double oldZoom = zoom;
+
+        zoom += e.Delta > 0 ? ZoomStep : -ZoomStep;
+        zoom = Math.Max(MinZoom, Math.Min(MaxZoom, zoom));
+
+        Point mousePos = e.GetPosition(MainCanvas);
+
+        CanvasScale.ScaleX = zoom;
+        CanvasScale.ScaleY = zoom;
+
+        var sv = (ScrollViewer)sender;
+
+        sv.ScrollToHorizontalOffset(
+            (sv.HorizontalOffset + mousePos.X) * zoom / oldZoom - mousePos.X);
+
+        sv.ScrollToVerticalOffset(
+            (sv.VerticalOffset + mousePos.Y) * zoom / oldZoom - mousePos.Y);
+
+        e.Handled = true;
+    }
+}

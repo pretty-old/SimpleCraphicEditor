@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Xe2o8HdAlhY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Hanf\\RiderProjects\\GraphicEditor\\GraphicEditor\\GraphicEditor.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Hanf\\.nuget\\packages\\sharpvectors.wpf\\1.8.5\\sharpvectors.wpf.1.8.5.nupkg.sha512"
+  ],
+  "logs": []
+}
